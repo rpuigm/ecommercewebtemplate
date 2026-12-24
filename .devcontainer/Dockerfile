@@ -34,5 +34,4 @@ RUN curl -fsSL "https://deb.nodesource.com/setup_${NODE_VERSION}.x" \
     && rm -rf /var/lib/apt/lists/*
 
 # Angular CLI y Copilot CLI
-RUN npm install -g @angular/cli \
-    && npm install -g @githubnext/copilot-cli
+RUN npm install -g @angular/cli
