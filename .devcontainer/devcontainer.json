@@ -16,6 +16,8 @@
   "customizations": {
     "vscode": {
       "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
         "vscjava.vscode-java-pack",
         "redhat.java",
         "angular.ng-template",
